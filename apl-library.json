@@ -1,0 +1,20 @@
+{
+  "name": "async_typer",
+  "package": "async-typer",
+  "version": "1.0.0",
+  "title": "مكتبة async_typer للغة APL",
+  "description": "مكتبة async_typer للغة APL. كلمات عربية للغة APL تلف حزمة async_typer.",
+  "entry": "async_typer_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "async-typer"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "async_typer"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-async_typer"
+}
